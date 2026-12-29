@@ -39,6 +39,7 @@ Next Steps
 • Add a custom Suricata rule that alerts on port scans.
 • Add screenshots of the Wireshark scan capture and the Suricata setup.
 • Try Kali Linux as a virtual machine on the ASUS.
+
 Conclusion
 
 This lab showed me how a port scan looks on the wire and why detection needs more than default settings. Suricata ran correctly, but the default rules did not flag a plain Nmap scan, so I used tcpdump and Wireshark to capture it and prove what happened. I also learned to troubleshoot a lost network connection step by step. Next, I plan to write my own detection, first as a custom Suricata rule and then as a small Python script that reads the logs.
