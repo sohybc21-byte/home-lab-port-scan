@@ -1,6 +1,8 @@
 Home Lab: Detecting a Port Scan
 By Sohaib
+
 Goal
+
 Build a small home network lab to learn networking, run an intrusion detection system, and capture and analyse a real port scan on my own devices.
 Lab Setup
 • Lab server: an old HP EliteBook Folio 9470m (Intel Core i5, 4 GB RAM) running Ubuntu Server, installed directly on the laptop from a bootable USB drive. Server name: homelab.
